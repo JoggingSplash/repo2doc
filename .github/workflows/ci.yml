@@ -73,7 +73,7 @@ jobs:
           repo2doc . -f md  -o out/repo.md  --no-timestamp
           repo2doc . -f tex -o out/repo.tex --no-timestamp
           repo2doc . -f md  -o out/repo-full.md --content full --no-timestamp
-      - uses: xu-cheng/latex-action@v3
+      - uses: xu-cheng/latex-action@v4
         with:
           root_file: repo.tex
           working_directory: out
