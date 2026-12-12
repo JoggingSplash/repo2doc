@@ -34,7 +34,7 @@ repo2doc = "repo2doc.cli:stable"
 [project.urls]
 Homepage = "https://github.com/JoggingSplash/repo2doc"
 Issues = "https://github.com/JoggingSplash/repo2doc/issues"
-Changelog = "https://github.com/JoggingSplash/repo2doc/blob/main/CHANGELOG.md"
+Changelog = "https://github.com/JoggingSplash/repo2doc/blob/stable/CHANGELOG.md"
 
 [tool.setuptools.dynamic]
 version = { attr = "repo2doc.__version__" }
